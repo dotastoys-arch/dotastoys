@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dotas - Ontdek & Leer!</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800;900&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --dotas-brown: #4A3121;
+            --dotas-orange: #F26101;
+            --dotas-blue: #4ABCF2;
+            --dotas-bg: #FFFBF5;
+        }
+        body {
+            font-family: 'Nunito', sans-serif;
+            background-color: var(--dotas-bg);
+            color: var(--dotas-brown);
+        }
+        h1, h2, h3, h4, .font-kids, .font-heading {
+            font-family: 'Lexend', sans-serif;
+            letter-spacing: -0.03em;
+        }
+        .dotas-card {
+            background: white;
+            border-radius: 40px;
+            border: 2px solid #F3E5D8;
+            box-shadow: 0 10px 0 #F3E5D8;
+            transition: all 0.2s ease-out;
+        }
+        .dotas-card:active {
+            transform: translateY(4px);
+            box-shadow: 0 4px 0 #F3E5D8;
+        }
+        .bounce-in {
+            animation: bounceIn 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        @keyframes bounceIn {
+            0% { transform: scale(0.3); opacity: 0; }
+            50% { transform: scale(1.05); opacity: 1; }
+            70% { transform: scale(0.9); }
+            100% { transform: scale(1); }
+        }
+        .waving {
+            animation: waving 3s ease-in-out infinite;
+            transform-origin: bottom center;
+        }
+        @keyframes waving {
+            0%, 100% { transform: rotate(-2deg) translateY(0); }
+            50% { transform: rotate(4deg) translateY(-5px); }
+        }
+        ::-webkit-scrollbar { width: 10px; }
+        ::-webkit-scrollbar-track { background: var(--dotas-bg); }
+        ::-webkit-scrollbar-thumb { background: #EBD9C8; border-radius: 10px; }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.564.0",
+    "@google/genai": "https://esm.sh/@google/genai@^1.41.0",
+    "react": "https://esm.sh/react@^19.2.4",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "canvas-confetti": "https://esm.sh/canvas-confetti@^1.9.3"
+  }
+}
+</script>
+</head>
+<body class="overflow-x-hidden">
+    <div id="root"></div>
+</body>
+</html>
